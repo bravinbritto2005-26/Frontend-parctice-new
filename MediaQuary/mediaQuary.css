@@ -1,0 +1,44 @@
+.main-container {
+    height: 100px;
+    width: 100%;
+    background-color: rgb(251, 204, 204);
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+nav ul {
+    display: flex;
+    list-style-type: none;
+    gap: 25px;
+}
+
+.inner-container {
+    display: flex;
+    align-items: center;
+}
+
+body {
+    margin: 0;
+}
+
+.contact-num {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+.inner-container_1 {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.order-btn {
+    border: none;
+    border-radius:27px;
+    background-color: #F04506;
+    padding: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+}

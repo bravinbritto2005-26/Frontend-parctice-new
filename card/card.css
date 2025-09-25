@@ -1,0 +1,33 @@
+.inner-container {
+    height: 240px;
+    width: 200px;
+    border: 3px solid black;
+
+}
+
+.heading {
+    text-align: center;
+
+}
+
+.twitter {
+    font-size: 13px;
+    text-align: center;
+}
+
+.read-btn {
+background-color: black;
+color: white;
+width:130px;
+padding: 6px;
+border-radius:35px;
+font-size: 15px;
+margin-left: 16px;
+}
+.insta-container{
+    background-color:pink;
+}
+.main-container{
+    display: flex;
+    
+}

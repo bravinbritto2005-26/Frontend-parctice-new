@@ -1,0 +1,64 @@
+.parent-container {
+    height: 939px;
+    width: 900px;
+    border: 3px solid whitesmoke;
+    margin: auto;
+    font-weight: 200;
+}
+
+h1 {
+    margin-top: -39px;
+
+    margin-left: 38px;
+}
+
+.image-1 {
+    height: 517px;
+    width: 900px;
+}
+
+h2 {
+    margin: 30px;
+    font-size: 33px;
+}
+
+.button {
+    background-color: green;
+    color: white;
+     width: 112px;
+    margin-left: 15px;
+    height: 50px;
+}
+
+.font-4 {
+    /* margin-left: 390px; */
+    padding: 31px; 
+    justify-content: center;
+    text-align: center;
+}
+
+
+.horizantal-rule {
+    width: 700px;
+    border: 1px solid;
+}
+
+
+.para-2 {
+    
+    margin: 15px;
+}
+
+.outer-container {
+     margin-left: 300px; 
+    /* margin: auto; */
+}
+.list{
+    display: flex;
+    gap: 25px;
+    /* text-align: center; */
+    justify-content: center;
+}
+.para-container{
+    text-align: center;
+}

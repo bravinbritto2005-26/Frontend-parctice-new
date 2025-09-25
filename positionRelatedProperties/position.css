@@ -1,0 +1,25 @@
+.main-container{
+    border: 1px solid black;
+height: 600px;
+width: 800px;
+}
+.box{
+    display: flex;
+    height: 100px;
+    width: 100px;
+    /* position: absolute; */
+}
+.box1{
+background-color: bisque;
+position: static;
+}
+.box2{
+background-color: blueviolet;
+ position: relative; 
+top: 10px;
+}
+.box3{
+background-color: greenyellow;
+position: absolute;
+left: 30px;
+}

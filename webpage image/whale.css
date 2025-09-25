@@ -1,0 +1,58 @@
+.container {
+    height: 1624px;
+    width: 948px;
+    border: 3px solid black;
+    margin: auto;
+}
+
+.scam {
+    background-color: green;
+    color: white;
+    height: 35px;
+    text-size-adjust: 30px;
+    padding: 4px;
+}
+
+.scam-1 {
+    background-color: orange;
+    color: white;
+    height: 35px;
+    size: 30px;
+    padding: 6px;
+}
+
+.measures {
+    background-color: rgba(3, 84, 3, 0.859);
+    color: white;
+    height: 35px;
+    padding: 6px;
+}
+
+.cyber {
+    background-color: rgb(169, 168, 168);
+    height: 95px;
+    /* justify-content: center; */
+    text-align: center;
+}
+
+.para-1 {
+    text-align: center;
+}
+
+.para-2 {
+    text-decoration: underline;
+    color: blue;
+    text-align: center;
+}
+
+.para-3 {
+    text-align: center;
+    color: brown;
+}
+
+.para-4 {
+   text-align: center;
+}
+.para-5{
+text-align: center;
+}

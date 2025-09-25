@@ -1,0 +1,60 @@
+body {
+    background: #878585;
+    color: #333;
+}
+
+
+.tabs {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 40px 0 20px;
+    
+}
+
+.tab {
+    position: relative;
+    font-weight: 600;
+    color: #333;
+    
+
+}
+
+
+
+
+
+
+.grid {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    padding: 20px 40px 60px;
+    
+}
+
+
+.card {
+    text-align: center;
+    color: #333;
+}
+
+.card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 4px;
+    margin-bottom: 12px;
+}
+
+.card h4 {
+    font-size: 15px;
+    font-weight: 600;
+    margin: 0;
+}
+.tab:hover{
+    
+    background-color: blue;
+}
